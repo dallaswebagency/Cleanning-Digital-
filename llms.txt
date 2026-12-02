@@ -12,7 +12,8 @@
 - [Services](https://cleanningdigital.com/services.html): Brand design, web design, local SEO, AI SEO, Google Business Profile, Google Ads, Meta ads, booking systems, support
 - [Pricing](https://cleanningdigital.com/pricing.html): Three fixed one-time website packages: $490, $650 and $780
 - [Our work](https://cleanningdigital.com/projects.html): Homepage designs built for cleaning companies
-- [About](https://cleanningdigital.com/about.html): Nakul Chandra and how CleaningDigital works
+- [About](https://cleanningdigital.com/about.html): Co-founders Karen Fennell and Nakul Chandra, Kove Marketing and how CleaningDigital works
+- [Book a free call](https://cleanningdigital.com/book-a-call.html): Book a call with Karen Fennell or Nakul Chandra
 - [Contact](https://cleanningdigital.com/contact.html): Book a discovery call
 - [Blog](https://cleanningdigital.com/blog.html): Guides on websites, local SEO, Google Ads, reviews and AI search for cleaning companies
 
@@ -26,6 +27,7 @@
 - [Booking system for cleaning companies](https://cleanningdigital.com/booking-system-for-cleaning-companies.html)
 - [Brand design for cleaning companies](https://cleanningdigital.com/brand-design-for-cleaning-companies.html)
 - [Website support for cleaning companies](https://cleanningdigital.com/website-support-for-cleaning-companies.html)
+- [Generative Engine Optimization (GEO) for cleaning companies](https://cleanningdigital.com/generative-engine-optimization-for-cleaning-companies.html)
 
 ## Locations
 - [Calgary, Alberta](https://cleanningdigital.com/cleaning-company-marketing-calgary-alberta.html): Marketing for Calgary cleaning companies, worked remotely
@@ -33,3 +35,6 @@
 
 ## Contact
 - Email: nakul@dallaswebagency.us
+
+## Guides
+- [How to List Your Cleaning Business on ChatGPT](https://cleanningdigital.com/how-to-list-your-cleaning-business-in-chatgpt.html)
